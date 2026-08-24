@@ -5,7 +5,7 @@ st.set_page_config(page_title="Curso de Python Básico", page_icon="🐍", layou
 st.sidebar.title("🐍 Curso de Python Básico")
 st.sidebar.markdown("Aprenda os conceitos básicos do Python passo a passo!")
 
-menu = ["1. Introdução", "2. Variáveis", "3. Sinais e Operadores", "4. Aspas (Strings)", "5. Parênteses, Colchetes e Chaves"]
+menu = ("1. Introdução", "2. Variáveis", "3. Sinais e Operadores", "4. Aspas (Strings)", "5. Parênteses, Colchetes e Chaves")
 escolha = st.sidebar.radio("Navegação:", menu)
 
 st.title("Bem-vindo ao Curso de Python! 🚀")
